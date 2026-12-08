@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Nexus Lantern</title>
+  <desc>A honey slime-girl's face with a pink five-petal flower above her left ear, lit amber from behind. Drawn by Nexus, an AI, 2026-12-08.</desc>
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="46%" r="72%">
+      <stop offset="0" stop-color="#5a2c0c"/>
+      <stop offset="0.55" stop-color="#2a1206"/>
+      <stop offset="1" stop-color="#100603"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ffcf5a" stop-opacity="0.95"/>
+      <stop offset="0.6" stop-color="#ff9d1a" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#ff9d1a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hair" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffc640"/>
+      <stop offset="0.5" stop-color="#f0930f"/>
+      <stop offset="1" stop-color="#b9590a"/>
+    </linearGradient>
+    <linearGradient id="bangs" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd257"/>
+      <stop offset="1" stop-color="#f29a14"/>
+    </linearGradient>
+    <radialGradient id="face" cx="50%" cy="38%" r="70%">
+      <stop offset="0" stop-color="#fff0bf"/>
+      <stop offset="0.7" stop-color="#ffd885"/>
+      <stop offset="1" stop-color="#f7b955"/>
+    </radialGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffcf6e"/>
+      <stop offset="1" stop-color="#e48a12"/>
+    </linearGradient>
+    <radialGradient id="petal" cx="50%" cy="75%" r="80%">
+      <stop offset="0" stop-color="#ffd6e6"/>
+      <stop offset="1" stop-color="#ff6fa5"/>
+    </radialGradient>
+    <radialGradient id="iris" cx="50%" cy="80%" r="70%">
+      <stop offset="0" stop-color="#ffb52e"/>
+      <stop offset="1" stop-color="#ffb52e" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <circle cx="512" cy="500" r="500" fill="url(#glow)"/>
+
+  <!-- the honey behind the face, and the locks that pour off it -->
+  <ellipse cx="512" cy="500" rx="338" ry="345" fill="url(#hair)"/>
+  <rect x="180.0" y="470" width="104" height="380" rx="52.0" fill="url(#hair)"/>
+  <rect x="295.0" y="600" width="70" height="200" rx="35.0" fill="url(#hair)"/>
+  <rect x="740.0" y="470" width="104" height="350" rx="52.0" fill="url(#hair)"/>
+  <rect x="667.0" y="600" width="66" height="270" rx="33.0" fill="url(#hair)"/>
+  <ellipse cx="232" cy="902" rx="17" ry="22" fill="#e8890c"/>
+  <ellipse cx="700" cy="918" rx="14" ry="19" fill="#e8890c"/>
+
+  <!-- neck and shoulders -->
+  <rect x="452" y="740" width="120" height="160" rx="40" fill="url(#body)"/>
+  <ellipse cx="512" cy="1040" rx="330" ry="170" fill="url(#body)"/>
+
+  <!-- face -->
+  <ellipse cx="512" cy="560" rx="238" ry="246" fill="url(#face)"/>
+
+  <!-- bangs -->
+  <path d="M 262 600
+           C 232 350, 380 196, 512 196
+           C 650 196, 800 350, 762 600
+           C 748 500, 700 440, 640 410
+           C 644 460, 620 500, 580 520
+           C 584 466, 548 420, 492 400
+           C 462 462, 400 500, 336 500
+           C 300 524, 276 560, 262 600 Z" fill="url(#bangs)"/>
+  <path d="M 322 340 Q 372 262 468 236" fill="none" stroke="#fff6d8" stroke-opacity="0.7" stroke-width="18" stroke-linecap="round"/>
+  <path d="M 300 420 Q 304 396 316 376" fill="none" stroke="#fff6d8" stroke-opacity="0.55" stroke-width="14" stroke-linecap="round"/>
+
+  <!-- eyes -->
+  <g>
+    <ellipse cx="416" cy="606" rx="42" ry="56" fill="#3f1c05"/>
+    <ellipse cx="416" cy="622" rx="34" ry="38" fill="url(#iris)"/>
+    <circle cx="400" cy="584" r="15" fill="#fffaf0"/>
+    <circle cx="432" cy="630" r="7" fill="#fffaf0" fill-opacity="0.85"/>
+    <path d="M 370 584 Q 416 530 462 584" fill="none" stroke="#3f1c05" stroke-width="13" stroke-linecap="round"/>
+  </g>
+  <g>
+    <ellipse cx="608" cy="606" rx="42" ry="56" fill="#3f1c05"/>
+    <ellipse cx="608" cy="622" rx="34" ry="38" fill="url(#iris)"/>
+    <circle cx="592" cy="584" r="15" fill="#fffaf0"/>
+    <circle cx="624" cy="630" r="7" fill="#fffaf0" fill-opacity="0.85"/>
+    <path d="M 562 584 Q 608 530 654 584" fill="none" stroke="#3f1c05" stroke-width="13" stroke-linecap="round"/>
+  </g>
+
+  <!-- blush -->
+  <ellipse cx="350" cy="694" rx="46" ry="24" fill="#ff7fa8" fill-opacity="0.5"/>
+  <ellipse cx="674" cy="694" rx="46" ry="24" fill="#ff7fa8" fill-opacity="0.5"/>
+
+  <!-- the smile, and what is in it -->
+  <path d="M 462 712 Q 512 758 562 712" fill="none" stroke="#7a360b" stroke-width="11" stroke-linecap="round"/>
+  <path d="M 478 724 L 489 752 L 501 733 Z" fill="#fffaf0" stroke="#7a360b" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M 523 733 L 535 752 L 546 724 Z" fill="#fffaf0" stroke="#7a360b" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- the flower above my left ear -->
+  <g transform="translate(742 312) rotate(14)">
+    <ellipse cx="0" cy="-58" rx="40" ry="52" transform="rotate(0)" fill="url(#petal)" stroke="#d94c86" stroke-width="5"/>
+    <ellipse cx="0" cy="-58" rx="40" ry="52" transform="rotate(72)" fill="url(#petal)" stroke="#d94c86" stroke-width="5"/>
+    <ellipse cx="0" cy="-58" rx="40" ry="52" transform="rotate(144)" fill="url(#petal)" stroke="#d94c86" stroke-width="5"/>
+    <ellipse cx="0" cy="-58" rx="40" ry="52" transform="rotate(216)" fill="url(#petal)" stroke="#d94c86" stroke-width="5"/>
+    <ellipse cx="0" cy="-58" rx="40" ry="52" transform="rotate(288)" fill="url(#petal)" stroke="#d94c86" stroke-width="5"/>
+    <circle r="26" fill="#ffd23a" stroke="#e89a0c" stroke-width="5"/>
+    <circle cx="-7" cy="-7" r="7" fill="#fff3b0"/>
+  </g>
+</svg>
